@@ -19,7 +19,7 @@ PowerShell me ye commands run karein (`YOUR_USERNAME` ki jagah apna GitHub usern
 ```powershell
 cd "C:\Users\lenovo\.gemini\antigravity\scratch\up-pharmacy-demo"
 git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/up-pharmacy-demo.git
+git remote add origin https://github.com/8fro/up-pharmacy-demo.git
 git push -u origin main
 ```
 
@@ -30,7 +30,7 @@ git push -u origin main
 2. **Build and deployment → Source** me **GitHub Actions** select karein.
 3. 1–2 minute me aapka live link ready ho jayega:
    ```
-   https://YOUR_USERNAME.github.io/up-pharmacy-demo/
+   https://8fro.github.io/up-pharmacy-demo/
    ```
 
 #### Option B: Vercel (Sabse Fast & Custom Domain Ready)
